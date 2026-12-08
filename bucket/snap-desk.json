@@ -1,12 +1,12 @@
 {
-  "version": "0.3.2",
+  "version": "0.3.7",
   "description": "Screenshot, pin, OCR and translation tool",
   "homepage": "https://github.com/bitdan/snap-desk",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.3.2/snap-desk-v0.3.2-windows-x64-standalone.exe#/snap-desk.exe",
-      "hash": "d4a7bb30aff382aed55c01c6140aca77c0b141afd78870cc83149f7b67633079"
+      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-windows-x64-standalone.exe#/snap-desk.exe",
+      "hash": "773bc992586018a943a8ea03693c5391fe67917636168843f0bfff3e320d7ac6"
     }
   },
   "bin": "snap-desk.exe",

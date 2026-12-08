@@ -1,0 +1,5 @@
+standalone	https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-windows-x64-standalone.exe	773bc992586018a943a8ea03693c5391fe67917636168843f0bfff3e320d7ac6
+setup	https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-windows-x64-setup.exe	3f16470facefbe0180b43e823b19d589db0c16ae918e0e96dbb645bcd53131bf
+dmg	https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-macos-arm64.dmg	ec4651ea4d31278d88b258b96cb801413aa45ba31dfa4352f8672bacc0462588
+deb	https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-linux-x64.deb	88115a8599dcb1cb5c485af3e04ac2a066c897e730c4d9625acfbeb2ec28bb1c
+appimage	https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-linux-x64.AppImage	2e762a75c7cac5fbfb4819802d3bfce900ab06865f2a347c8b4cf8b24d66ca41

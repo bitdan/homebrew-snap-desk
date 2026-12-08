@@ -1,6 +1,6 @@
 cask "snap-desk" do
-  version "0.3.2"
-  sha256 "62e040de44fec95271a6c5c4704837a1d391558a8d26e0313db0abef5b8e0444"
+  version "0.3.7"
+  sha256 "ec4651ea4d31278d88b258b96cb801413aa45ba31dfa4352f8672bacc0462588"
 
   url "https://github.com/bitdan/snap-desk/releases/download/v#{version}/snap-desk-v#{version}-macos-arm64.dmg"
   name "Snap Desk"

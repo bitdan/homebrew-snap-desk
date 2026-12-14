@@ -1,25 +1,25 @@
 {
-  "version": "0.3.7",
+  "version": "0.4.8",
   "assets": {
     "standalone": {
-      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-windows-x64-standalone.exe",
-      "sha256": "773bc992586018a943a8ea03693c5391fe67917636168843f0bfff3e320d7ac6"
+      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.4.8/snap-desk-v0.4.8-windows-x64-standalone.exe",
+      "sha256": "4e8dd380f60d5f0f3c87cd0fd9a28895e7c93db6d4c4ab2ab0f829403fd518d1"
     },
     "setup": {
-      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-windows-x64-setup.exe",
-      "sha256": "3f16470facefbe0180b43e823b19d589db0c16ae918e0e96dbb645bcd53131bf"
+      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.4.8/snap-desk-v0.4.8-windows-x64-setup.exe",
+      "sha256": "7568c44af0ef4c57f1b8d1c8a487efd8543ff7b0a4bfafe652622d0a3c2a0e01"
     },
     "dmg": {
-      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-macos-arm64.dmg",
-      "sha256": "ec4651ea4d31278d88b258b96cb801413aa45ba31dfa4352f8672bacc0462588"
+      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.4.8/snap-desk-v0.4.8-macos-arm64.dmg",
+      "sha256": "abd8fc450073e4744704a67c759ee73df4db598d95755ff505eb851ea9bf9402"
     },
     "deb": {
-      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-linux-x64.deb",
-      "sha256": "88115a8599dcb1cb5c485af3e04ac2a066c897e730c4d9625acfbeb2ec28bb1c"
+      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.4.8/snap-desk-v0.4.8-linux-x64.deb",
+      "sha256": "035030c3249011e2f38c231a40e3640b572f184083db90ae2148bdf45c0a96f8"
     },
     "appimage": {
-      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.3.7/snap-desk-v0.3.7-linux-x64.AppImage",
-      "sha256": "2e762a75c7cac5fbfb4819802d3bfce900ab06865f2a347c8b4cf8b24d66ca41"
+      "url": "https://github.com/bitdan/snap-desk/releases/download/v0.4.8/snap-desk-v0.4.8-linux-x64.AppImage",
+      "sha256": "fa7b940e84530c8dbcd3127b6fde5cd3dfa0646f9857c2f81a091dc45c03259c"
     }
   }
 }
